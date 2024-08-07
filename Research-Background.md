@@ -8,6 +8,7 @@ The environmental impact is a critical concern in evaluating the sustainability 
 According to Sikdar (2009), this kind of problem can be stated as comparing various multi-dimensional choices, and using a numerical value can help in decision-making (Sikdar, 2009). Therefore, a quantifiable indicator is necessary. This indicator should encapsulate all impact categories for a single product into a single index, simplifying comparison across different supply chains during decision-making.
 
 **Aggregated Index Computation Methods**
+
 Various aggregated index computation methods have been reported in the literature. To compare different manufacturing processes of the same product, Sikdar (2009) defined an aggregated metric measuring the relative distance of each process to a predetermined reference process. This distance was defined by the geometric mean of the factor indicators normalized by those of the reference process. This index works well when all indicators are environmental degrading or positive indicators but suffers when any indicators assume zero or negative values (Sikdar et al., 2012).
 
 On the other hand, a simple Euclidean distance is also erroneous because it ignores the effect of positive and negative differences between two processes and is not suitable when different indicators have different units (Sikdar, 2009)]. To solve this problem, Sikdar et al. (2012) compute a sustainability index by adapting the transformation of reference points to the option with the minimum value and then utilizing the normalized Euclidean distance. This method preserves the same ordering as the geometric mean formula by choosing different reference points, although the values of the indices differ.
@@ -17,12 +18,15 @@ Similarly, the Canberra distance utilized by Brandi et al. (2014) offers another
 Olinto (2014) proposes the vector space theory for comparing the sustainability index of various manufacturing processes. This method provides a normed linear space via simple normalization and the ordinary Euclidean metric. This theory treats positive and negative indicators alike and represents the physical system faithfully. The normalization transformation utilized in vector space theory is a true representation of the original dataset (Olinto, 2015). The ratio found after this normalization preserves meaningfulness for both ratio scale and interval scale datasets. Furthermore, the aggregate sustainability indices defined by the norms of linear spaces are robust. This method is universal to the extent that different processes assessed separately and defined by similar indicators are comparable. This is a consequence of the fact that comparable processes have the same a priori reference points, namely the origin.
 
 **Green Value of a Supply Chain**
+
 The proposed solution is the Green Value of a supply chain, a single index computed using a function based on life cycle assessment (LCA) and vector space theories. This function allows for a comprehensive and comparable assessment of environmental sustainability across various supply chains (Islam, Ponnambalam, & Lam, 2016).
 
 **Function Description**
+
 The Sustainability Indicator Function calculates the Green Value by aggregating different environmental impact categories into a single index. This function leverages vector space theories to normalize and combine the impacts, considering the unique measurement units of each category.
 
 **Steps in the Function:**
+
 1. Data Collection: Gather data on various environmental impact categories across the supply chain's life cycle stages (manufacturing, distribution, etc.).
 
 2. Normalization: Normalize the data to account for different units of measurement, converting them into a common scale.
@@ -32,6 +36,7 @@ The Sustainability Indicator Function calculates the Green Value by aggregating 
 4. Index Calculation: Compute the Green Value index from the aggregated vector, providing a quantifiable measure of the supply chain's overall environmental impact.
 
 **Example Calculation**
+
 Consider a supply chain for battery production. Environmental impact categories include carbon emissions (kg CO2), water usage (liters), and energy consumption (kWh). The function will:
 
 1. Collect data for each category at different life cycle stages.
