@@ -1,6 +1,6 @@
 <!-- _Sidebar.md -->
 
-#L Contents
+# Contents
 
 ### [Home](https://github.com/DERBersk/batteryapi/wiki)
 ### [Introduction](https://github.com/DERBersk/batteryapi/wiki/Introduction)
