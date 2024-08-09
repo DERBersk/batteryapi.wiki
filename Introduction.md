@@ -33,4 +33,5 @@ Support sustainable practices and meet environmental objectives.
 
  
 # Goal Formulation
-After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we decided to develop an intelligent tool for supplier selection and order optimization.
+After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we decided to develop an intelligent tool for supplier selection and order optimization. After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we have decided to develop an intelligent tool for supplier selection and order optimization. Our tool will consist of the following modules:
+1. Supplier Management: This module aims to enhance the supplier selection procedure and strategic sourcing by centralizing data and providing an interactive user interface. It will help in maintaining up-to-date and accurate information related to individual suppliers and the materials they offer.
