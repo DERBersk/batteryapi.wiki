@@ -68,4 +68,5 @@ Olinto, A. C. (2014). Vector space theory of sustainability assessment of indust
 
 # Reliability Index
 # Geopolitical Risk Index
+A select few nations have an excess of the resources that are essential to the manufacturing of batteries. Many of these are prone to diplomatic conflicts or political turmoil.China, Australia and Chile are the biggest players in lithium extraction. China also holds a dominant position in chemical manufacturing and refining of lithium, monopolizing the lithium market.
 # Optimal Order Planning
