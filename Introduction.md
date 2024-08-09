@@ -33,3 +33,4 @@ Support sustainable practices and meet environmental objectives.
 
  
 # Goal Formulation
+After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we decided to develop an intelligent tool for supplier selection and order optimization.
