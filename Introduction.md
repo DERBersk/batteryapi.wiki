@@ -40,4 +40,5 @@ After analyzing the problem statement and thoroughly understanding the operation
 
 2. Production Management: Ensure that the material needs for ongoing projects are aligned with the availability of suppliers to ensure the right quantity and quality of materials are available at the right time. This module provides clear visibility of open projects, products under manufacture, and the amount and type of materials required in the manufacturing process. The project-level data realized in this module helps organizations monitor their material availability based on their project needs.
 
-3. Order Recommendation:
+3. Order Recommendation: This module streamlines procurement scheduling by accounting for varying material demands. The order management module offers clear visibility of the quantity, price, and average lead time of individual materials to enhance order planning.The order planning dashboard includes geopolitical, sustainability, and reliability risk indices of key material suppliers, which helps in selecting suitable suppliers to place important orders.
+
