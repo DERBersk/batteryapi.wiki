@@ -33,5 +33,11 @@ Support sustainable practices and meet environmental objectives.
 
  
 # Goal Formulation
-After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we decided to develop an intelligent tool for supplier selection and order optimization. After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we have decided to develop an intelligent tool for supplier selection and order optimization. Our tool will consist of the following modules:
-1. Supplier Management: This module aims to enhance the supplier selection procedure and strategic sourcing by centralizing data and providing an interactive user interface. It will help in maintaining up-to-date and accurate information related to individual suppliers and the materials they offer.
+
+After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we decided to develop an intelligent tool for supplier selection and order optimization. Our tool consist of the following modules:
+
+1. Supplier Management: This module aims to improve the supplier selection process and strategic sourcing by centralizing data and providing an interactive user interface. It will help maintain up-to-date and accurate information related to individual suppliers and the materials they offer. Comprehensive material data & map functionality facilitate real-time insights and prompt responses​ for searches about material suppliers. The supplier reliability index provided in this module helps evaluate supplier trustworthiness​.
+
+2.Production Management: Ensure that the material needs for ongoing projects are aligned with the availability of suppliers to ensure the right quantity and quality of materials are available at the right time. This module provides clear visibility of open projects, products under manufacture, and the amount and type of materials required in the manufacturing process. The project-level data realized in this module helps organizations monitor their material availability based on their project needs.
+
+3. Order Recommendation:
