@@ -77,6 +77,8 @@ G is articles mentioning adverse geopoliticial events and U is total number of a
 
 References:
 
+Caldara, D., & Iacoviello, M. (2022). Measuring Geopolitical Risk. American Economic Review, 112(4), 1194-1225.
+
 Cai, F. (2021). Economics of pandemic: Weathering the storm and restoring growth. Routledge.
 
 KPMG. (2022). Impacts of the Russia-Ukraine war on supply chains. KPMG. https://kpmg.com/us/en/articles/2022/impacts-russia-ukraine-war-supply-chains.html
