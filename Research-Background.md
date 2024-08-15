@@ -91,3 +91,33 @@ Kaufmann, D., Kraay, A., & Mastruzzi, M. (2010). The Worldwide Governance Indica
 
 
 # Optimal Order Planning
+
+Effective order planning is essential for maintaining a well-functioning supply chain, particularly in industries with high demand variability and complex supplier networks. The optimal order planning process is designed to streamline procurement operations by calculating the most efficient order quantities while considering multiple strategic factors such as price, lead time, sustainability, and risk.
+
+#### Algorithm Foundation
+
+The optimal order planning process implemented in this project is grounded in a heuristic approach, specifically the Network Heuristic method, which has been adapted to the unique requirements of battery production. The algorithm operates on a weekly basis, adjusting to the dynamic nature of supply and demand over a rolling five-week period. This method ensures that the procurement process remains responsive to changing conditions and can adapt to fluctuations in material availability and production schedules.
+
+#### Key Steps in the Algorithm
+
+1. **Strategy Determination**: The algorithm begins by determining the most appropriate strategy for supplier selection for each material. This strategy could prioritize factors such as sustainability, risk minimization, cost efficiency, or lead time reduction. The choice of strategy is critical as it directly influences supplier selection and, ultimately, the overall efficiency and effectiveness of the supply chain.
+
+2. **Supplier Selection**: Once the strategy is set, the algorithm selects the supplier that best aligns with the chosen criteria. For instance, if sustainability is prioritized, the supplier with the highest sustainability index will be selected. Similarly, if cost is the focus, the supplier offering the lowest price will be chosen.
+
+3. **Demand Calculation**: The algorithm calculates the total material demand by forecasting future requirements and adding a safety stock buffer. This step ensures that the organization maintains sufficient inventory to meet production needs without overstocking, which could lead to increased holding costs.
+
+4. **Order Recommendation**: The algorithm compares the forecasted demand with current stock levels. If the available stock is insufficient to meet the upcoming demand, the algorithm calculates the minimum order quantity necessary to cover the shortfall, ensuring that production schedules are not disrupted.
+
+5. **Output Generation**: Finally, the algorithm generates a list of recommended orders, detailing the required quantities and the selected suppliers. This output provides actionable insights for procurement teams, allowing them to place orders that align with the organization’s strategic objectives.
+
+#### Data Requirements
+
+The effectiveness of the optimal order planning algorithm relies heavily on accurate and comprehensive data. Key data inputs include current inventory levels, safety stock requirements, supplier attributes (such as sustainability and risk indices), current pricing, lead times, and forecasted demand. The integration of these data points allows the algorithm to make informed decisions that optimize procurement operations.
+
+#### Conclusion
+
+The optimal order planning algorithm developed in this project represents a significant advancement in procurement strategy. By incorporating a heuristic approach tailored to the specific needs of battery production, the algorithm not only improves operational efficiency but also supports strategic goals related to sustainability, risk management, and cost optimization. This implementation is a critical step toward developing a more resilient and responsive supply chain capable of adapting to the evolving demands of the battery industry.
+
+---
+
+References: (Placeholder for actual references to align with the style you provided)
