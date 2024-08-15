@@ -119,3 +119,5 @@ The effectiveness of the optimal order planning algorithm relies heavily on accu
 The optimal order planning algorithm developed in this project represents a significant advancement in procurement strategy. By incorporating a heuristic approach tailored to the specific needs of battery production, the algorithm not only improves operational efficiency but also supports strategic goals related to sustainability, risk management, and cost optimization. This implementation is a critical step toward developing a more resilient and responsive supply chain capable of adapting to the evolving demands of the battery industry.
 
 References:
+* Choi, S.-B., Dey, B. K., Kim, S. J., & Sarkar, B. (2022). Intelligent servicing strategy for an online-to-offline (O2O) supply chain under demand variability and controllable lead time. RAIRO-Operations Research, 56, 1623-1653.
+* Yavari, M., & Geraeli, M. (2019). Heuristic method for robust optimization model for green closed-loop supply chain network design of perishable goods. Journal of Cleaner Production, 226, 282-305.
