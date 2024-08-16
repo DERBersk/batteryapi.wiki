@@ -22,7 +22,7 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
   - Dominik, Niklas, Nour, Maja, Zeynep, Deran, Atul
 
 - **Presented in Intermediary**
-  - Atul, Deran, Maja, Zeynep
+  - Atul, Deran, Maja, Zeynep, Nour
 
 - **Presented in Final Presentation**
   - Deran (Indices), Dominik (Backend), Niklas (Introduction / Motivation), Nour (Frontend)
