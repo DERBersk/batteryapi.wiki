@@ -4,28 +4,22 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
   - Deran, Niklas
 
 - **Frontend Design / Implementation**
-  - Niklas, Nour
+  - Niklas, Nour, Maja (supported in the end)
 
 - **Developed Map View**
   - Nour
 
 - **Backend Development (Design, Implementation, Initialization, Documentation)**
-  - Dominik, Atul (initialization support)
+  - Dominik, Nour (DevOps), Atul (initial support)
 
 - **Mock Data Generation**
-  - Atul
+  - Atul, Maja, Zeynep
 
 - **Index Development (Supplier Reliability, Geopolitical Risk, Sustainability)**
   - Atul (Supplier Reliability), Deran (Geopolitical Risk), Zeynep (Sustainability), Dominik (Integration)
 
-- **Helped with Backend DevOps**
-  - Nour
-
 - **Participated in Expert Interviews**
-  - Dominik, Niklas, Nour, Maja, Zeynep
-
-- **Frontend Development Support in Final Phase**
-  - Maja
+  - Dominik, Niklas, Nour, Maja, Zeynep, Deran, Atul
 
 - **Presented in Intermediary**
   - Atul, Deran, Maja, Zeynep
