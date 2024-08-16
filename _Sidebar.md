@@ -9,7 +9,6 @@
 ### [Backend](https://github.com/DERBersk/batteryapi/wiki/Backend)
 ### [Discussion](https://github.com/DERBersk/batteryapi/wiki/Discussion)
 ### [Project Managment](https://github.com/DERBersk/batteryapi/wiki/Project-Management)
-### [Limitiations & Future Outlook](https://github.com/DERBersk/batteryapi/wiki/Limitations-&-Future-Outlook)
 ### [Conclusion](https://github.com/DERBersk/batteryapi/wiki/Conclusion)
 
 ---
