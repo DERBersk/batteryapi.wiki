@@ -2,13 +2,14 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
 
 | **Task**                                                                  | **People Involved**                                                      |
 |---------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Project Management / Communication with FFB                               | Deran, Niklas                                                            |
-| Frontend Design / Implementation                                          | Niklas, Nour, Maja (supported in the end)                                |
-| Developed Map View                                                        | Nour                                                                     |
-| Backend Development (Design, Implementation, Initialization, Documentation) | Dominik, Nour (DevOps), Atul (initial support)                            |
-| Optimal Order Planning                                                    | Dominik                                                                  |
-| Mock Data Generation                                                      | Atul, Maja, Zeynep                                                       |
-| Index Development (Supplier Reliability, Geopolitical Risk, Sustainability) | Atul (Geopolitical Risk), Deran (Reliability), Zeynep (Sustainability), Dominik (Integration) |
-| Participated in Expert Interviews                                         | Dominik, Niklas, Nour, Maja, Zeynep, Deran, Atul                         |
-| Presented in Intermediary                                                 | Atul, Deran, Maja, Zeynep, Nour                                          |
-| Presented in Final Presentation                                           | Deran (Indices), Dominik (Backend), Niklas (Introduction / Motivation), Nour (Frontend) |
+| Project Management / Communication with FFB                               | - Deran<br>- Niklas                                                      |
+| Frontend Design / Implementation                                          | - Niklas<br>- Nour<br>- Maja (supported in the end)                      |
+| Developed Map View                                                        | - Nour                                                                   |
+| Backend Development (Design, Implementation, Initialization, Documentation) | - Dominik<br>- Nour (DevOps)<br>- Atul (initial support)                 |
+| Optimal Order Planning                                                    | - Dominik                                                                |
+| Mock Data Generation                                                      | - Atul<br>- Maja<br>- Zeynep                                             |
+| Index Development (Supplier Reliability, Geopolitical Risk, Sustainability) | - Atul (Geopolitical Risk)<br>- Deran (Reliability)<br>- Zeynep (Sustainability)<br>- Dominik (Integration) |
+| Participated in Expert Interviews                                         | - Dominik<br>- Niklas<br>- Nour<br>- Maja<br>- Zeynep<br>- Deran<br>- Atul |
+| Presented in Intermediary                                                 | - Atul<br>- Deran<br>- Maja<br>- Zeynep<br>- Nour                        |
+| Presented in Final Presentation                                           | - Deran (Indices)<br>- Dominik (Backend)<br>- Niklas (Introduction / Motivation)<br>- Nour (Frontend) |
+
