@@ -1,49 +1,7 @@
 Our team organized in a SCRUM-like fashion, with team calls occurring every Monday and Friday to reflect on progress and feedback gathered. The following task distributions will describe contributions to the overall final solution, assuming contributions for the presentations created were distributed evenly.
 
-- **Mock Data Generation**
-  - Atul
-
-- **Supplier Reliability Index**
-  - Atul
-
-- **Assisted Backend initialization in the beginning**
-  - Atul
-
-- **Presented in the Intermediary**
-  - Atul, Maja, Zeynep
-
 - **Project Management / Communication with FFB**
   - Deran, Niklas
-
-- **Helped in first phase of Frontend**
-  - Deran
-
-- **Coordinated Index efforts**
-  - Deran
-
-- **Geopolitical Risk Index**
-  - Deran
-
-- **Presented in Intermediary & Indices in the final presentation**
-  - Deran
-
-- **Implemented and designed Backend logic**
-  - Dominik
-
-- **Implemented mock-APIs for “user systems”**
-  - Dominik
-
-- **Integrated Index Logic**
-  - Dominik
-
-- **Backend Documentation**
-  - Dominik
-
-- **Participated in expert interviews**
-  - Dominik, Niklas, Nour, Maja, Zeynep
-
-- **Presented Backend in Final Presentation**
-  - Dominik
 
 - **Frontend Design / Implementation**
   - Niklas, Nour
@@ -51,21 +9,26 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
 - **Developed Map View**
   - Nour
 
-- **Helped with backend DevOps**
+- **Backend Development (Design, Implementation, Initialization, Documentation)**
+  - Dominik, Atul (initialization support)
+
+- **Mock Data Generation**
+  - Atul
+
+- **Index Development (Supplier Reliability, Geopolitical Risk, Sustainability)**
+  - Atul (Supplier Reliability), Deran (Geopolitical Risk), Zeynep (Sustainability), Dominik (Integration)
+
+- **Helped with Backend DevOps**
   - Nour
 
-- **Presented Frontend in final presentation**
-  - Nour
+- **Participated in Expert Interviews**
+  - Dominik, Niklas, Nour, Maja, Zeynep
 
-- **Presented Introduction / Motivation in the final presentation**
-  - Niklas
-
-- **Part of Data Team**
-  - Maja, Zeynep
-
-- **Supported Frontend development in final phase**
+- **Frontend Development Support in Final Phase**
   - Maja
 
-- **Worked on Sustainability Index**
-  - Zeynep
-    Presented in the Intermediary|
+- **Presented in Intermediary**
+  - Atul, Deran, Maja, Zeynep
+
+- **Presented in Final Presentation**
+  - Deran (Indices), Dominik (Backend), Niklas (Introduction / Motivation), Nour (Frontend)
