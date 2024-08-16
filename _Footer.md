@@ -1,4 +1,0 @@
----
-
-- Niklas Blöcker
-- Dominik Eitner
