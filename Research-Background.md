@@ -83,15 +83,15 @@ G is articles mentioning adverse geopoliticial events and U is total number of a
 
 References:
 
-Caldara, D., & Iacoviello, M. (2022). Measuring Geopolitical Risk. American Economic Review, 112(4), 1194-1225.
+* Caldara, D., & Iacoviello, M. (2022). Measuring Geopolitical Risk. American Economic Review, 112(4), 1194-1225.
 
-Cai, F. (2021). Economics of pandemic: Weathering the storm and restoring growth. Routledge.
+* Cai, F. (2021). Economics of pandemic: Weathering the storm and restoring growth. Routledge.
 
-KPMG. (2022). Impacts of the Russia-Ukraine war on supply chains. KPMG. https://kpmg.com/us/en/articles/2022/impacts-russia-ukraine-war-supply-chains.html
+* KPMG. (2022). Impacts of the Russia-Ukraine war on supply chains. KPMG. https://kpmg.com/us/en/articles/2022/impacts-russia-ukraine-war-supply-chains.html
 
-Habib, K., Hamelin, L., & Wenzel, H. (2016). A dynamic perspective of the geopolitical supply risk of metals. Journal of Cleaner Production, 133, 850-858. https://doi.org/10.1016/j.jclepro.2016.05.118
+* Habib, K., Hamelin, L., & Wenzel, H. (2016). A dynamic perspective of the geopolitical supply risk of metals. Journal of Cleaner Production, 133, 850-858. https://doi.org/10.1016/j.jclepro.2016.05.118
 
-Kaufmann, D., Kraay, A., & Mastruzzi, M. (2010). The Worldwide Governance Indicators: Methodology and analytical issues. World Bank Policy Research Working Paper, No. 5430. The World Bank. https://doi.org/10.1596/1813-9450-5430
+* Kaufmann, D., Kraay, A., & Mastruzzi, M. (2010). The Worldwide Governance Indicators: Methodology and analytical issues. World Bank Policy Research Working Paper, No. 5430. The World Bank. https://doi.org/10.1596/1813-9450-5430
 
 
 
