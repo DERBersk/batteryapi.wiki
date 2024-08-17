@@ -17,36 +17,28 @@ References:
 
 
 # Problem Formulation
-Project Title: 
+Fraunhofer's battery procurement processes are currently burdened by outdated manual methods, primarily relying on Excel spreadsheets. These methods are not only time-consuming but also likely to lead to significant inefficiencies and errors, which spread across the organization, causing delays and inconsistencies in critical operations. This reliance on manual processes has created obstacles that make it difficult to respond swiftly and effectively in a rapidly evolving market (Tang et al., 2023)
 
-Optimal Supplier Selection and Order Recommendation for Battery Procurement 
+As Fraunhofer expands its battery production capabilities, the limitations of these outdated systems have become increasingly obvious. The lack of real-time data sharing and collaboration tools across multiple Fraunhofer offices adds to the problem, making it difficult to synchronize efforts and make informed decisions. The current setup forces procurement teams to rely heavily on gut instincts rather than data-driven insights, increasing the risk of costly mistakes and missed opportunities (Li et al., 2020).
 
-Background: 
+While some Fraunhofer offices have adopted alternative ERP tools to address these challenges, these solutions come with their own set of problems. High costs and a lack of customization to meet the specific needs of the battery industry have made these tools a less-than-ideal fit. The necessity for a more tailored, cost-effective solution is clear—a system that not only meets the specific demands of battery production but also integrates seamlessly with Fraunhofer's broader objectives (Ziemba & Gago, 2022).
 
-The rapid growth in electric vehicle (EV) sales and the expected shift to electric cars by 2040 highlight the increasing demand for efficient battery production. The battery market is experiencing significant investments and growth, but it faces challenges such as supply chain complexity and the need for advanced integration. Additionally, there is a strong push towards a circular economy to mitigate environmental and social impacts.  
- 
+To address these challenges, this project sets the following objectives: 
 
-Fraunhofer, as a leading research organization, is expanding its capabilities in battery production. To support this expansion, Fraunhofer seeks to enhance its supply chain management. The organization requires an efficient, cost-effective alternative to manage its complex supply chain, optimize procurement, and ensure sustainability in its operations. 
+* Centralize data aggregation for supplier management. 
 
- 
+* Enable integration of supply chain processes to manage risks, uncertainties, and complexities. 
 
-Problem Statement: 
+* Provide real-time monitoring and a system of recommendations to enhance decision-making and operational efficiency. 
 
-This project addresses the problem of the current reliance on manual processes, particularly using Excel, that leads to significant inefficiencies and potential errors, which affects Fraunhofer's battery procurement processes. Additionally, the existing systems lack the capability for real-time data sharing and collaboration across multiple Fraunhofer offices.  The battery production expansion of Fraunhofer highlights the problem and the need for an efficient and integrated supply chain management system. These manual tasks and reliance on gut feeling for procurement planning and decisions create risks and inconsistencies. 
+* Support sustainable practices and meet environmental objectives. 
 
-Although some Fraunhofer offices utilize an alternative ERP tool that partially meets the project objectives, the high costs associated with this tool, combined with the specific requirements of the battery industry, necessitate the development of a cost-effective, custom-designed automated system. 
+References:
 
- 
+* Li, Z., Guo, H., Barenji, A. V., Wang, W., Guan, Y., & Huang, G. (2020). A sustainable production capability evaluation mechanism based on blockchain, LSTM, analytic hierarchy process for supply chain network. International Journal of Production Research, 58(22), 7399-7419. https://doi.org/10.1080/00207543.2020.1740342
 
-Objectives: 
+* Ziemba, P., & Gago, I. (2022). Uncertainty of preferences in the assessment of supply chain management systems using the PROMETHEE method. Symmetry, 14(5), 1043. https://doi.org/10.3390/sym14051043
 
-Centralize data aggregation for supplier management. 
-
-Enable integration of supply chain processes to manage risks, uncertainties, and complexities. 
-
-Provide real-time monitoring and a system of recommendations to enhance decision-making and operational efficiency. 
-
-Support sustainable practices and meet environmental objectives. 
 
  
 # Goal Formulation
