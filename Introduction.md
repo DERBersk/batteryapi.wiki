@@ -17,29 +17,29 @@ References:
 
 
 # Problem Formulation
-Fraunhofer's battery procurement processes are currently burdened by outdated manual methods, primarily relying on Excel spreadsheets. These methods are not only time-consuming but also likely to lead to significant inefficiencies and errors, which spread across the organization, causing delays and inconsistencies in critical operations. This reliance on manual processes has created obstacles that make it difficult to respond swiftly and effectively in a rapidly evolving market (Tang et al., 2023)
 
-As Fraunhofer expands its battery production capabilities, the limitations of these outdated systems have become increasingly obvious. The lack of real-time data sharing and collaboration tools across multiple Fraunhofer offices adds to the problem, making it difficult to synchronize efforts and make informed decisions. The current setup forces procurement teams to rely heavily on gut instincts rather than data-driven insights, increasing the risk of costly mistakes and missed opportunities (Li et al., 2020).
+In an era where technological advancements are driving operational efficiencies across industries, the current reliance on manual processes, particularly the use of Excel spreadsheets, poses significant challenges for Fraunhofer's battery procurement processes. This reliance not only results in inefficiencies but also introduces a substantial risk of errors, undermining the effectiveness of procurement strategies. Research has shown that manual data handling can lead to significant operational inefficiencies and increased risks of errors, particularly in sectors where precision and reliability are critical (Vieira et al., 2020). The limitations of existing systems, particularly their inability to facilitate real-time data sharing and collaboration across Fraunhofer's multiple offices, further increase these challenges. As Fraunhofer seeks to expand its battery production capabilities, the shortcomings of these manual processes become more pronounced, highlighting the critical need for a robust, integrated supply chain management system.
 
-While some Fraunhofer offices have adopted alternative ERP tools to address these challenges, these solutions come with their own set of problems. High costs and a lack of customization to meet the specific needs of the battery industry have made these tools a less-than-ideal fit. The necessity for a more tailored, cost-effective solution is clear—a system that not only meets the specific demands of battery production but also integrates seamlessly with Fraunhofer's broader objectives (Ziemba & Gago, 2022).
+Moreover, while some Fraunhofer offices have adopted alternative ERP tools such as SAP, these systems often fall short of meeting the specific requirements of the battery sector. Traditional ERP systems like SAP are designed for broader industrial applications and often lack the flexibility required to accommodate the unique demands of the battery industry, such as rapid innovation cycles and stringent regulatory requirements. Studies highlight that general-purpose ERP systems may not effectively integrate with the specific processes required in niche industries like battery manufacturing, where the high costs of customization and the challenges of meeting industry-specific needs can present significant barriers (Pattanayak et al., 2019). The combination of high costs and limitations in addressing industry-specific needs underscores the necessity for a cost-effective, custom-designed automated system.
 
-To address these challenges, this project sets the following objectives: 
+Recent studies have also highlighted the importance of integrating real-time data-sharing capabilities to improve team collaboration, which is critical in enhancing decision-making and operational efficiency. Integration within supply chains can significantly improve operational performance by reducing risks and streamlining processes (Munir et al., 2020). As Fraunhofer continues to expand, adopting such technologies is not only a strategic imperative but also a necessity to meet operational and environmental objectives.
 
-* Centralize data aggregation for supplier management. 
+**Objectives:**
 
-* Enable integration of supply chain processes to manage risks, uncertainties, and complexities. 
+1. Centralize Data Aggregation for Supplier Management: Establish a unified platform for the collection and analysis of supplier data to streamline management processes and enhance supplier relationships.
 
-* Provide real-time monitoring and a system of recommendations to enhance decision-making and operational efficiency. 
+2. Integrate Supply Chain Processes: Develop a system that integrates the supply chain to better manage risks, address uncertainties, and handle the complexities in the battery production industry.
 
-* Support sustainable practices and meet environmental objectives. 
+3. Enable Real-Time Monitoring and Recommendations: Implement a system capable of real-time data analysis and the generation of actionable recommendations to improve decision-making and operational efficiency.
 
-References:
+4. Support Sustainable Practices: Design the system to align with Fraunhofer’s commitment to sustainability, ensuring that procurement processes contribute positively to environmental objectives.
 
-* Li, Z., Guo, H., Barenji, A. V., Wang, W., Guan, Y., & Huang, G. (2020). A sustainable production capability evaluation mechanism based on blockchain, LSTM, analytic hierarchy process for supply chain network. International Journal of Production Research, 58(22), 7399-7419. https://doi.org/10.1080/00207543.2020.1740342
+**References:**
+* Vieira, A. A. C., Dias, L., Santos, M. Y., Pereira, G., & Oliveira, J. A. (2020). Supply chain data integration: A literature review. Journal of Industrial Information Integration, 19, 100161. DOI:10.1016/j.jii.2020.100161
 
-* Ziemba, P., & Gago, I. (2022). Uncertainty of preferences in the assessment of supply chain management systems using the PROMETHEE method. Symmetry, 14(5), 1043. https://doi.org/10.3390/sym14051043
+* Pattanayak, S., Roy, S., & Satpathy, B. (2019). Does Integration of Business Processes and ERP Improves Supply Chain Performances? Evidence from Indian Capital Goods Industry. Vision: The Journal of Business Perspective, 23(3), 341-356. DOI:10.1177/0972262919862902
 
-
+* Munir, M., Jajja, M. S. S., Chatha, K. A., & Farooq, S. (2020). Supply chain risk management and operational performance: The enabling role of supply chain integration. International Journal of Production Economics, 227, 107667. DOI:10.1016/j.ijpe.2020.107667
  
 # Goal Formulation
 
