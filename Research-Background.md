@@ -6,6 +6,8 @@ The environmental impact is a critical concern in evaluating the sustainability 
 1. Measurement Units: Each impact category is measured in different units, complicating the aggregation of these impacts into a single comparable metric (Bare, 2014).
 
 According to Sikdar (2009), this kind of problem can be stated as comparing various multi-dimensional choices, and using a numerical value can help in decision-making (Sikdar, 2009). Therefore, a quantifiable indicator is necessary. This indicator should encapsulate all impact categories for a single product into a single index, simplifying comparison across different supply chains during decision-making.
+For instance, sourcing raw materials from a remote mining site might result in higher transportation emissions. However, if this site uses more sustainable practices, such as utilizing renewable energy for mining operations, the overall environmental impact could be lower compared to a closer site with less sustainable practices (Llamas-Orozco et al., 2023).
+
 
 **Aggregated Index Computation Methods**
 
@@ -37,32 +39,56 @@ The Sustainability Indicator Function calculates the Green Value by aggregating 
 
 **Example Calculation**
 
-Consider a supply chain for battery production. Environmental impact categories include carbon emissions (kg CO2), water usage (liters), and energy consumption (kWh). The function will:
+Consider a supply chain for battery production. Environmental impact categories include carbon emissions (kg CO2), water usage (liters), and energy consumption (kWh). The specific data collected for a particular stage in the supply chain are as follows:
 
-1. Collect data for each category at different life cycle stages.
+Carbon Emissions: 1,200 kg CO2
+Water Usage: 15,000 liters
+Energy Consumption: 10,000 kWh
 
-2. Normalize the data (e.g., converting each impact to a percentage of its maximum observed value).
+**Step 1: Normalization**
 
-3. Aggregate the normalized values using vector space techniques to form a single vector.
+Let's assume the maximum observed values for these categories across all supply chains are:
 
-4. Calculate the Green Value index from the vector, which can then be used to compare the environmental sustainability of different supply chains.
+Carbon Emissions: 2,000 kg CO2
+Water Usage: 20,000 liters
+Energy Consumption: 15,000 kWh
+Normalize each category by dividing the specific value by the maximum observed value:
 
-For instance, sourcing raw materials from a remote mining site might result in higher transportation emissions. However, if this site uses more sustainable practices, such as utilizing renewable energy for mining operations, the overall environmental impact could be lower compared to a closer site with less sustainable practices (Llamas-Orozco et al., 2023).
+Normalized Carbon Emissions: 1,200 / 2,000 = 0.6
+Normalized Water Usage: 15,000 / 20,000 = 0.75
+Normalized Energy Consumption: 10,000 / 15,000 = 0.67
 
-References:
-Bare, J. (2014). Development of impact assessment methodologies for environmental sustainability. Clean Technologies and Environmental Policy, 16(5), 681-690. doi:10.1007/s10098-013-0685-4.
+**Step 2: Vector Space Aggregation**
 
-Islam, S., Ponnambalam, S. G., & Lam, H. L. (2016). A novel framework for analyzing the green value of food supply chain based on life cycle assessment. Clean Technologies and Environmental Policy, 18(5), 1351–1364. doi:10.1007/s10098-016-1153-7
+Aggregate the normalized values into a vector:
 
-Llamas-Orozco, J. A., Meng, F., Walker, G. S., Abdul-Manan, A. F. N., MacLean, H. L., Posen, I. D., McKechnie, J., & Amon, C. H. (2023). Estimating the environmental impacts of global lithium-ion battery supply chain: A temporal, geographical, and technological perspective. PNAS Nexus, 2(1), 1357-1373. doi:10.1093/pnasnexus/pgad361.
+Vector Representation: (0.6, 0.75, 0.67)
 
-Sikdar, S. K. (2009). On aggregating multiple indicators into a single metric for sustainability. Clean Technologies and Environmental Policy, 11(2), 157-161. doi:10.1007/s10098-008-0175-2
+**Step 3: Index Calculation**
 
-Sikdar, S. K., Sengupta, D., & Harten, P. (2012). More on aggregating multiple indicators into a single index for sustainability analyses. Clean Technologies and Environmental Policy, 14(5), 765-773. doi:10.1007/s10098-011-0456-3
+Square each normalized value: For the given example, square the normalized values of carbon emissions (0.6), water usage (0.75), and energy consumption (0.67). In this case: 0.36, 0.5625, and 0.4489 respectively.
 
-Brandi, H. S., Daroda, R. J., & Olinto, A. C. (2014). The use of the Canberra metrics to aggregate metrics to sustainability. Clean Technologies and Environmental Policy, 16(5), 911-920. doi:10.1007/s10098-013-0693-4
+Sum the squared values: Add the squared values together to get the total sum. 
+Total sum = 0.36 + 0.5625 + 0.4489 = 1.3714
 
-Olinto, A. C. (2014). Vector space theory of sustainability assessment of industrial processes. Clean Technologies and Environmental Policy, 16(8), 1815-1820. doi:10.1007/s10098-014-0728-0
+Take the square root of the sum: Finally, calculate the square root of the total sum to get the Green Value index which is 1.17.
+This index value (1.17) represents the overall environmental impact of this battery supply chain. Lower Green Value indices indicate more sustainable supply chains, while higher values indicate greater environmental impact.
+
+
+**References:**
+* Bare, J. (2014). Development of impact assessment methodologies for environmental sustainability. Clean Technologies and Environmental Policy, 16(5), 681-690. doi:10.1007/s10098-013-0685-4.
+
+* Islam, S., Ponnambalam, S. G., & Lam, H. L. (2016). A novel framework for analyzing the green value of food supply chain based on life cycle assessment. Clean Technologies and Environmental Policy, 18(5), 1351–1364. doi:10.1007/s10098-016-1153-7
+
+* Llamas-Orozco, J. A., Meng, F., Walker, G. S., Abdul-Manan, A. F. N., MacLean, H. L., Posen, I. D., McKechnie, J., & Amon, C. H. (2023). Estimating the environmental impacts of global lithium-ion battery supply chain: A temporal, geographical, and technological perspective. PNAS Nexus, 2(1), 1357-1373. doi:10.1093/pnasnexus/pgad361.
+
+* Sikdar, S. K. (2009). On aggregating multiple indicators into a single metric for sustainability. Clean Technologies and Environmental Policy, 11(2), 157-161. doi:10.1007/s10098-008-0175-2
+
+* Sikdar, S. K., Sengupta, D., & Harten, P. (2012). More on aggregating multiple indicators into a single index for sustainability analyses. Clean Technologies and Environmental Policy, 14(5), 765-773. doi:10.1007/s10098-011-0456-3
+
+* Brandi, H. S., Daroda, R. J., & Olinto, A. C. (2014). The use of the Canberra metrics to aggregate metrics to sustainability. Clean Technologies and Environmental Policy, 16(5), 911-920. doi:10.1007/s10098-013-0693-4
+
+* Olinto, A. C. (2014). Vector space theory of sustainability assessment of industrial processes. Clean Technologies and Environmental Policy, 16(8), 1815-1820. doi:10.1007/s10098-014-0728-0
 
 
 
