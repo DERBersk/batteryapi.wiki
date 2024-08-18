@@ -52,7 +52,8 @@ Let's assume the maximum observed values for these categories across all supply 
 Carbon Emissions: 2,000 kg CO2
 Water Usage: 20,000 liters
 Energy Consumption: 15,000 kWh
-Normalize each category by dividing the specific value by the maximum observed value:
+
+* Normalize each category by dividing the specific value by the maximum observed value:
 
 Normalized Carbon Emissions: 1,200 / 2,000 = 0.6
 Normalized Water Usage: 15,000 / 20,000 = 0.75
@@ -60,18 +61,18 @@ Normalized Energy Consumption: 10,000 / 15,000 = 0.67
 
 **Step 2: Vector Space Aggregation**
 
-Aggregate the normalized values into a vector:
+* Aggregate the normalized values into a vector:
 
 Vector Representation: (0.6, 0.75, 0.67)
 
 **Step 3: Index Calculation**
 
-Square each normalized value: For the given example, square the normalized values of carbon emissions (0.6), water usage (0.75), and energy consumption (0.67). In this case: 0.36, 0.5625, and 0.4489 respectively.
+* Square each normalized value: For the given example, square the normalized values of carbon emissions (0.6), water usage (0.75), and energy consumption (0.67). In this case: 0.36, 0.5625, and 0.4489 respectively.
 
-Sum the squared values: Add the squared values together to get the total sum. 
+* Sum the squared values: Add the squared values together to get the total sum. 
 Total sum = 0.36 + 0.5625 + 0.4489 = 1.3714
 
-Take the square root of the sum: Finally, calculate the square root of the total sum to get the Green Value index which is 1.17.
+* Take the square root of the sum: Finally, calculate the square root of the total sum to get the Green Value index which is 1.17.
 This index value (1.17) represents the overall environmental impact of this battery supply chain. Lower Green Value indices indicate more sustainable supply chains, while higher values indicate greater environmental impact.
 
 
