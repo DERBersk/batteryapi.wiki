@@ -8,6 +8,9 @@ Unit conversion: Currently, our tool provides material amounts in a fixed unit s
 
 Project Calendar: This feature will enhance project visibility and facilitate a thorough understanding and analysis of project-related data and production plans, ultimately leading to better production management. The feature provides an easy interface for accessing projects through a calendar and editing produced products.
 
-Optimal Order Amount: This feature will recommend an Optimal  Order Quantity. 
+Optimal Order Amount: This feature will recommend an Optimal  Order Quantity.
 
+                                                 $$
+                                                 EOQ = \sqrt{\frac{2DS}{H}}
+                                                 $$
 
