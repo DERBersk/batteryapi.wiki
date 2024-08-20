@@ -2,7 +2,7 @@
 
 # Contents
 
-### [Home](https://github.com/DERBersk/batteryapi/wiki)
+### [Documentation ‐ Project Seminar](https://github.com/DERBersk/batteryapi/wiki)
 ### [Introduction](https://github.com/DERBersk/batteryapi/wiki/Introduction)
 ### [Research Background](https://github.com/DERBersk/batteryapi/wiki/Research-Background)
 ### [Frontend](https://github.com/DERBersk/batteryapi/wiki/Frontend)
