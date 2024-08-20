@@ -105,13 +105,13 @@ The supply chain for critical minerals, particularly those concentrated in a sma
 
 GPR is associated with wars, terrorism, and any tensions among states and political actors, the threat realization, and the escalation of adverse events that affect the peaceful course of international relations. We Measure adverse geopolitical events and associated risks based on a tally of newspaper articles covering geopolitical tensions based on regularly updated keywords (e.g. trade war, economic sanctions, economic restrictions, terrorism, etc) (Caldara et. al., 2022). Below is the formula to calculate Geopolitical risk based on this approach.
 
-<div align="center">
+$$
+GPR \propo \frac{G}{\mu}
+$$
 
 ![GPR Formula](https://latex.codecogs.com/svg.image?GPR\propto\frac{G}{\mu})
 
-</div>
-
-Where, G is articles mentioning adverse Geopoliticial events and μ is total number of articles.
+Where, $G$ is articles mentioning adverse Geopoliticial events and $\mu$ is total number of articles.
 
 **References:**
 
