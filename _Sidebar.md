@@ -1,8 +1,9 @@
 <!-- _Sidebar.md -->
 
+### [Startup Page](https://github.com/DERBersk/batteryapi/wiki)
+
 # Contents
 
-### [Documentation](https://github.com/DERBersk/batteryapi/wiki)
 ### [Introduction](https://github.com/DERBersk/batteryapi/wiki/Introduction)
 ### [Research Background](https://github.com/DERBersk/batteryapi/wiki/Research-Background)
 ### [Frontend](https://github.com/DERBersk/batteryapi/wiki/Frontend)
