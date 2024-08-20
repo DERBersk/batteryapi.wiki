@@ -1,4 +1,4 @@
-![Logo: Universität Muenster](https://github.com/DERBersk/batteryapi/blob/main/lib/images/unimuenster.png)[]
+![Logo: Universität Muenster](https://github.com/DERBersk/batteryapi/blob/main/lib/images/unimuenster.png)
 
 * Nour Abdelmaksoud
 * Dominik Eitner
