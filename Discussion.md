@@ -10,6 +10,3 @@ After the project solution was presented, it is now relevant to reflect on the p
 - **Support sustainable practices and meet environmental objectives:** With the introduction of sustainability indices and the requirements for product-emission data, taking sustainability goals into account becomes easy. Based on communication with our project-partner Fraunhofer FFB, we are assuming emission data to be provided to us by the respective product suppliers. Our project then leverages this data to calculate the sustainability of their products and can optimize ordering decision for the lowest emissions, in order to reduce Co2 footprints and hit sustainability goals defined by our users.
 
 Our proposed solution addresses all of the originally defined objectives and allows future users to leverage existing data sources- and connection to extrapolate new insights and make informed ordering decisions. The maturity of our proposed features varies, with our architecture offering the opportunity to implement new features easily.
-
-[Limitations and Future Outlook](https://github.com/DERBersk/batteryapi/wiki/Limitations-&-Future-Outlook)
-
