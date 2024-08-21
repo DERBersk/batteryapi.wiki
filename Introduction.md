@@ -8,7 +8,8 @@ Fraunhofer, a leading research organization, is at the forefront of expanding it
 
 Given the anticipated increase in production scale, Fraunhofer requires a more sophisticated approach to supplier selection and order management. The need for centralized data aggregation and smart decision-making tools is paramount to improving efficiency, reducing costs, and meeting both environmental and operational goals. This project aims to address these needs by developing an intelligent tool for supplier management and order recommendation that integrates real-time data, supports sustainability objectives, and is adaptable to Fraunhofer’s expanding infrastructure.
 
-References:
+**References:**
+
 * Boostani, A., Jolai, F., & Bozorgi-Amiri, A. (2021). Designing a sustainable humanitarian relief logistics model in pre-and postdisaster management.International journal of sustainable transportation, 15(8), 604-620.
 * BloombergNEF. (2023). BNEF Electric Vehicle Outlook 2023. Bloomberg Finance L.P.
 * Saputro, T. E., Figueira, G., & Almada-Lobo, B. (2022). A comprehensive framework and literature review of supplier selection under different purchasing strategies. Computers & Industrial Engineering, 167, 108010. https://doi.org/10.1016/j.cie.2022.108010
