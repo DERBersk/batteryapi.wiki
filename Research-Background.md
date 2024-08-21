@@ -92,9 +92,38 @@ This index value $(1.17)$ represents the overall environmental impact of this ba
 
 * Olinto, A. C. (2014). Vector space theory of sustainability assessment of industrial processes. Clean Technologies and Environmental Policy, 16(8), 1815-1820. doi:10.1007/s10098-014-0728-0
 
-
-
 # Reliability Index
+
+Among the many priorities companies focus on, optimizing processes with suppliers is of paramount importance (Pečený et al. 2020). This focus is particularly significant for achieving high performance levels and securing a competitive advantage in the marketplace (García-Alcaraz et al. 2021). Intense competition compels companies to operate in unpredictable environments, often encountering significant risks (Mensah and Merkuryev 2014). When these risks materialize, they can have detrimental effects on an organization’s supply chain (SC), leading to reduced profitability and the erosion of competitive advantages (Mensah and Merkuryev 2014). In recent years, the study of risk, vulnerability, and resilience in supply chains has gained prominence due to the increasing frequency of disruptions caused by geopolitical tensions and natural disasters, such as the Covid-19 pandemic (Rahman et al. 2022; Biedermann and Kotzab 2021; Elleuch et al. 2016). 
+
+Resilience and vulnerability are closely linked concepts in supply chain management (Elleuch et al. 2016). Recently, research on vulnerability and resilience has gained traction, though there is still no universally agreed-upon definition of the supply chain (Elleuch et al. 2016; Soni et al. 2014). A commonly accepted view defines resilience as a system's ability to continue functioning during a major disruption and to recover by either returning to its original state or transitioning to a new, more desirable state (Biedermann and Kotzab 2021; Elleuch et al. 2016; Soni et al. 2014; Christopher and Peck 2004). Moreover, Dickel et al. (2023) emphasize that disruptions can be either short-term or long-term. Resilience plays a critical role in assessing how vulnerable a company’s system is (Elleuch et al. 2016). 
+
+To effectively mitigate supply chain disruptions caused by vulnerabilities, companies must adopt strategies to identify these vulnerabilities and enhance their supply chain resilience. Failing to do so could compromise their ability to maintain performance and regain stability in the face of challenges (Dickel et al. 2023; Elleuch et al. 2016). 
+
+Assessing supplier reliability is crucial for building resilience because reliable suppliers help ensure the continuous flow of goods and services, even in the face of disruptions. When a supplier is dependable, it reduces the risk of supply chain interruptions, which can stem from various factors like natural disasters, economic instability, or political turmoil (Christopher et al 2004). Reliable suppliers are more likely to have contingency plans in place, such as alternative sourcing strategies or robust inventory management, which contribute to the overall resilience of the supply chain. By ensuring supplier reliability, businesses can maintain their operations during unexpected events, avoid costly delays, and sustain customer satisfaction (Christopher et al 2004). 
+
+The deviation from target is a critical metric used to assess the reliability of a supplier's delivery performance used by companies such as SAP (Source siehe ppt -einfügen). This measure specifically evaluates how closely a supplier's actual delivery dates align with the agreed-upon target delivery dates. By analyzing this deviation, companies can gain valuable insights into the consistency and predictability of their suppliers, which are essential for maintaining an efficient and resilient supply chain. The deviation from target is typically aggregated over multiple deliveries to provide a comprehensive view of a supplier’s performance over time. 
+
+The calculation of the deviation from target can be done by following four steps. First, the Total Number of Historical Orders is needed. This is the total number of orders placed with the supplier over the period being evaluated. Secondly, the Number of On-Time Deliveries by the specific supplier is needed. This represents the count of deliveries that met the agreed-upon target date. Thirdly, the company which is assessing its suppliers needs to set a target. This is the target proportion of deliveries that are expected to be on time. It is usually set by the company as a performance benchmark. Finally, the values are being inserted into the formula below resulting in getting the result for the deviation from target. 
+
+$$
+Deviation from Target = (\frac{Number of On Time Deliveries}{Total Number of Historical Orders})-Defined Target
+$$
+
+If the result is positive, it indicates that the supplier's on-time delivery performance exceeds the defined target. If the result equals zero, it means that the supplier's on-time delivery performance exactly matches the defined target. If the deviation from target is negative, it means that the supplier's on-time delivery performance falls short of the defined target. This indicates that the supplier is not meeting the expected standard for on-time deliveries. 
+
+As an example we can assume that our company made $100$ orders in the past month which of $90$ where delivered on-time. The defined target by our company equals $95%$. The calculation for assessing the supplier reliability index based on the deviation from target would be: 
+
+$$
+Deviation from Target = (\frac{90}{100})-0.95 = 0.90 - 0.95 = -0.05
+$$ 
+
+In this case, the deviation from target is $-0.05$, meaning the supplier's on-time delivery rate is $5%$ below the defined target of $95%$. This negative result suggests that the supplier is underperforming in terms of delivering on time. 
+
+**References:**
+
+
+
 # Geopolitical Risk Index
 
 A select few nations have an excess of the resources that are essential to the manufacturing of batteries. Many of these are prone to diplomatic conflicts or political turmoil.China, Australia and Chile are the biggest players in lithium extraction. China also holds a dominant position in chemical manufacturing and refining of lithium, monopolizing the lithium market. Over-reliance on China for lithium poses a serious supply chain concern, given the on-going trade conflict between the US and China (Cai Fang. Economics of pandemic: Weathering the storm and restoring growth, 2021). 
