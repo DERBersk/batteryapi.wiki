@@ -9,7 +9,7 @@ According to Sikdar (2009), this kind of problem can be stated as comparing vari
 For instance, sourcing raw materials from a remote mining site might result in higher transportation emissions. However, if this site uses more sustainable practices, such as utilizing renewable energy for mining operations, the overall environmental impact could be lower compared to a closer site with less sustainable practices (Llamas-Orozco et al., 2023).
 
 
-## **Aggregated Index Computation Methods**
+### **Aggregated Index Computation Methods**
 
 Various aggregated index computation methods have been reported in the literature. To compare different manufacturing processes of the same product, Sikdar (2009) defined an aggregated metric measuring the relative distance of each process to a predetermined reference process. This distance was defined by the geometric mean of the factor indicators normalized by those of the reference process. This index works well when all indicators are environmental degrading or positive indicators but suffers when any indicators assume zero or negative values (Sikdar et al., 2012).
 
@@ -19,15 +19,15 @@ Similarly, the Canberra distance utilized by Brandi et al. (2014) offers another
 
 Olinto (2014) proposes the vector space theory for comparing the sustainability index of various manufacturing processes. This method provides a normed linear space via simple normalization and the ordinary Euclidean metric. This theory treats positive and negative indicators alike and represents the physical system faithfully. The normalization transformation utilized in vector space theory is a true representation of the original dataset (Olinto, 2014). The ratio found after this normalization preserves meaningfulness for both ratio scale and interval scale datasets. Furthermore, the aggregate sustainability indices defined by the norms of linear spaces are robust. This method is universal to the extent that different processes assessed separately and defined by similar indicators are comparable.
 
-## **Green Value of a Supply Chain**
+### **Green Value of a Supply Chain**
 
 The proposed solution is the Green Value of a supply chain, a single index computed using a function based on life cycle assessment (LCA) and vector space theories. This function allows for a comprehensive and comparable assessment of environmental sustainability across various supply chains (Islam, Ponnambalam, & Lam, 2016).
 
-## **Function Description**
+### **Function Description**
 
 The Sustainability Indicator Function calculates the Green Value by aggregating different environmental impact categories into a single index. This function leverages vector space theories to normalize and combine the impacts, considering the unique measurement units of each category.
 
-## **Steps in the Function:**
+### **Steps in the Function:**
 
 1. Data Collection: Gather data on various environmental impact categories across the supply chain's life cycle stages (manufacturing, distribution, etc.).
 
@@ -37,7 +37,7 @@ The Sustainability Indicator Function calculates the Green Value by aggregating 
 
 4. Index Calculation: Compute the Green Value index from the aggregated vector, providing a quantifiable measure of the supply chain's overall environmental impact.
 
-## **Example Calculation**
+### **Example Calculation**
 
 Consider a supply chain for battery production. Environmental impact categories include carbon emissions (kg CO2), water usage (liters), and energy consumption (kWh). The specific data collected for a particular stage in the supply chain are as follows:
 
@@ -45,7 +45,7 @@ Carbon Emissions: $1,200$ kg CO2
 Water Usage: $15,000$ liters  
 Energy Consumption: $10,000$ kWh
 
-### **Step 1: Normalization**
+#### **Step 1: Normalization**
 
 Let's assume the maximum observed values for these categories across all supply chains are:
 
@@ -59,13 +59,13 @@ Normalized Carbon Emissions: $\frac{1,200}{2,000} = 0.6$
 Normalized Water Usage: $\frac{15,000}{20,000} = 0.75$  
 Normalized Energy Consumption: $\frac{10,000}{15,000} = 0.67$
 
-### **Step 2: Vector Space Aggregation**
+#### **Step 2: Vector Space Aggregation**
 
 * Aggregate the normalized values into a vector:
 
 Vector Representation: $(0.6, 0.75, 0.67)$
 
-### **Step 3: Index Calculation**
+#### **Step 3: Index Calculation**
 
 * Square each normalized value: For the given example, square the normalized values of carbon emissions $(0.6)$, water usage $(0.75)$, and energy consumption $(0.67)$. In this case: $0.36$, $0.5625$, and $0.4489$ respectively.
 
