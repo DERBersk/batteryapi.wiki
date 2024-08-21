@@ -11,3 +11,5 @@ After the project solution was presented, it is now relevant to reflect on the p
 
 Our proposed solution addresses all of the originally defined objectives and allows future users to leverage existing data sources- and connection to extrapolate new insights and make informed ordering decisions. The maturity of our proposed features varies, with our architecture offering the opportunity to implement new features easily.
 
+[Limitations and Future Outlook](https://github.com/DERBersk/batteryapi/wiki/Limitations-&-Future-Outlook)
+
