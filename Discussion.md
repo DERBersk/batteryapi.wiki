@@ -17,7 +17,7 @@ Throughout the development process of the tool, our greatest challenge was the l
 
 * **Risk indexing for all countries:** We need to identify suitable data sources to incorporate the country risk index for many countries that are currently not available in our tool. For instance, the country risk index for African nations is missing in our tool. Since we will be adding new suppliers from various countries in the future, it is essential to assess the country risk index for all the missing countries.
 
-* **Price scaling:** Currently, there is only one active price for materials offered by a specific supplier. In reality, bulk orders (wholesale prices) are always lower compared to smaller orders. We aim to implement a feature that displays different active prices based on the order amount for each supplier-material connection. This will be integrated with optimal order heuristic and supplier selection processes.
+* **Price scaling:** Currently, there is only one active price for materials offered by a specific supplier. In reality, bulk orders (wholesale prices) are always lower compared to smaller orders (Chen et al., 2007). We aim to implement a feature that displays different active prices based on the order amount for each supplier-material connection. This will be integrated with optimal order heuristic and supplier selection processes.
 
 * **Unit conversion:** Currently, our tool provides material amounts in a fixed unit specific to each material. In the future, we plan to introduce a unit conversion table to allow for easy conversion of units for each material. This will enable us to use different units for different applications of the tool. For example, in product composition where we may use small quantities of a specific material, we would need to display the amount in milligrams. On the other hand, in order quantity, we may need to use kilograms or tons as the unit for materials, especially for bulk amounts.
 
@@ -36,3 +36,5 @@ With additional time, adequate budget, and abundant relevant data, we aim to rea
 **References:**
 
 * Harris, F. W. (1913). How many parts to make at once. Factory: The Magazine of Management, 10(2), 135-136, 152.
+
+* Chen, X., Sim, M., Simchi-Levi, D., & Sun, P. (2007). Risk aversion in inventory management. Operations Research, 55(5), 828-842. https://doi.org/10.1287/opre.1070.0427.
