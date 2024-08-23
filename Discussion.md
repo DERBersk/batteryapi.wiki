@@ -13,7 +13,7 @@ Our proposed solution addresses all of the originally defined objectives and all
 
 ----
 ## Limitations & Future Outlook
-Throughout the development process of the tool, our greatest challenge was the limited availability of abundant and relevant data. This hindered our ability to implement features such as demand forecasting, as we lacked historical data and faced a general absence of necessary information.  Integrating the solution with existing WMS and MES is also a complex task and a major limitation to overcome in the future. Due to time constraints, some advanced features have been delayed for future implementation. Below are the features that we kept for future implementation:
+Throughout the development process of the tool, our greatest challenge was the limited availability of abundant and relevant data. This hindered our ability to implement features such as demand forecasting, as we lacked historical data and faced a general absence of necessary information.  Integrating the solution with existing WMS and MES is also a complex task and a major limitation to overcome in the future. Due to time constraints, some advanced features have been delayed for future implementation. Below are the features that we kept as concepts for future implementation:
 
 * **Risk indexing for all countries:** We need to identify suitable data sources to incorporate the country risk index for many countries that are currently not available in our tool. For instance, the country risk index for African nations is missing in our tool. Since we will be adding new suppliers from various countries in the future, it is essential to assess the country risk index for all the missing countries.
 
