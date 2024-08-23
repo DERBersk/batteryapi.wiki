@@ -6,6 +6,7 @@
 ## Table of Contents
 
 - [Getting Started](#getting-started)
+  - [App Usage](#app-usage)
   - [Installation](#installation)
   - [Dependencies](#dependencies)
   - [Running the App](#running-the-app)
