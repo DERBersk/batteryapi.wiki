@@ -11,5 +11,5 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
 | Index Development (Supplier Reliability, Geopolitical Risk, Sustainability) | - Atul (Geopolitical Risk)<br>- Deran (Reliability & Geopolitical Risk)<br>- Zeynep (Sustainability)<br>- Dominik (Integration) |
 | Participated in Expert Interviews                                         | - Dominik<br>- Niklas<br>- Nour<br>- Maja<br>- Zeynep<br>- Deran |
 | Presented in Intermediary                                                 | - Atul<br>- Deran<br>- Maja<br>- Zeynep<br>- Nour                        |
-| Presented in Final Presentation                                           | - Deran (Indices)<br>- Dominik (Backend)<br>- Niklas (Introduction / Motivation)<br>- Nour (Frontend) |
+| Presented in Final Presentation                                           | - Deran (Indices)<br>- Dominik (Implementation)<br>- Niklas (Introduction / Motivation)<br>- Nour (Frontend) |
 
