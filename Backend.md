@@ -121,12 +121,12 @@ The Options endpoint allows for management of the general Options. Order Data ca
 
 1. Pull the Repository from GitHub ([Repository Link](https://github.com/DERBersk/batteryapi))
 2. Install python ([Python Installation](https://www.python.org/downloads/))
-3. Install all packages from the requirements.txt file
-4. Configure the config.json document by entering:
+3. Install all packages from the [requirements.txt](requirements.txt) file
+4. Configure the [config.json](config.json) document by entering:
     * the Email information
     * the Company Name
     * the database (when developing, a path to a data.db file suffices)
-5. Run `python app.py` in the terminal (also possible in VSCode or other editors)
+5. Run `python api/app.py` in the terminal (also possible in VSCode or other editors)
 
 When completing the steps, the BatteryAPI is running. An other way to launch the application is to use Docker, which is described in the following.
 
@@ -134,7 +134,7 @@ When completing the steps, the BatteryAPI is running. An other way to launch the
 
 1. Pull the Repository from GitHub ([Repository Link](https://github.com/DERBersk/batteryapi))
 2. Install docker ([Docker Installation](https://docs.docker.com/get-docker/))
-3. Configure the config.json document by entering:
+3. Configure the [config.json](config.json) document by entering:
     * the Email information
     * the Company Name
     * the database (when developing, a path to a data.db file suffices)
@@ -152,6 +152,8 @@ Local development is the fastest way to implement new features and to test them.
 The code is currently structured the following way:
 
 ```
+├── api
+│   ├── app.py
 ├── documentation
 │   ├── ...
 ├── functions
@@ -164,15 +166,14 @@ The code is currently structured the following way:
 │   ├── ...
 ├── templates
 │   ├── ...
-├── extensions.py
-└── app.py
+└── extensions.py
 ```
 
+* `api/app.py` is the core of the project and activates all routes and initiates the database. This file is called when starting the application.
 * `documentation` encompasses all Markdown files regarding routing and a guide on how to add new fields.
-* `functions` includes all python files regarding more complex functions to be separated from the route files.
+* `functions` includes all Python files regarding more complex functions to be separated from the route files.
 * `lib` holds all files that are in the category of either data or images.
 * `models` includes all database structures (tables and columns) and their respective functions to be used on one specific instance of the table.
-* `routes` regards all defined routes. These do not have to be, but currently are all registered in the app.py file.
+* `routes` regards all defined routes. These do not have to be but currently are all registered in the app.py file.
 * `templates` includes all html files used for supplier access.
 * `extensions.py` defines all Singleton objects, such as the database and the scheduler
-* `app.py` is the core of the project and activates all routes and initiates the database. This file is called when starting the application.
