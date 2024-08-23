@@ -3,12 +3,12 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
 | **Task**                                                                  | **People Involved**                                                      |
 |---------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | Project Management / Communication with FFB                               | - Deran<br>- Niklas                                                      |
-| Frontend Design / Implementation                                          | - Niklas<br>- Nour<br>- Maja (supported in the end)                      |
+| Frontend Design / Implementation                                          | - Niklas<br>- Nour<br>- Maja (supported in the end) - Deran (initial setup & dashboard concept)                      |
 | Developed Map View                                                        | - Nour                                                                   |
 | Backend Development (Design, Implementation, Initialization, Documentation) | - Dominik<br>- Nour (DevOps)<br>- Atul (initial support)                 |
 | Optimal Order Planning                                                    | - Dominik                                                                |
 | Mock Data Generation                                                      | - Atul<br>- Maja<br>- Zeynep<br> - Dominik                                             |
-| Index Development (Supplier Reliability, Geopolitical Risk, Sustainability) | - Atul (Geopolitical Risk)<br>- Deran (Reliability)<br>- Zeynep (Sustainability)<br>- Dominik (Integration) |
+| Index Development (Supplier Reliability, Geopolitical Risk, Sustainability) | - Atul (Geopolitical Risk)<br>- Deran (Reliability & Geopolitical Risk)<br>- Zeynep (Sustainability)<br>- Dominik (Integration) |
 | Participated in Expert Interviews                                         | - Dominik<br>- Niklas<br>- Nour<br>- Maja<br>- Zeynep<br>- Deran |
 | Presented in Intermediary                                                 | - Atul<br>- Deran<br>- Maja<br>- Zeynep<br>- Nour                        |
 | Presented in Final Presentation                                           | - Deran (Indices)<br>- Dominik (Backend)<br>- Niklas (Introduction / Motivation)<br>- Nour (Frontend) |
