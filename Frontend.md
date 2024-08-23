@@ -40,9 +40,47 @@
 ## Getting Started
 
 ### App Usage
+
 Before diving into the app's development and deployment specifics, it's important to first understand how the app works and functions.
-#### Home Page 
+
+#### Home Page
+
+The first page that loads after logging in is the dashboard page which is also the main home page. 
 ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/dashboard_1.png)
+
+### Supplier Management
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_2.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_3.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_4.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_5.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_6.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_8.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_9.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_10.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_11.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_12.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_13.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_14.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_15.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_16.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_17.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_18.png)
+### Production Management
+`![Production Dashboard (WIP)](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_19.png)`
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_20.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_21.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_22.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_23.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_24.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_25.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_26.png)
+### Order Management
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/order_27.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/order_28.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/order_29.png)
+![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/order_30.png)
+
+
 ### Installation
 
 1. Clone the repository: `git clone https://github.com/NourAshraf01/ffb-procure-web.git`
