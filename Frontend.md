@@ -43,7 +43,7 @@
 Before diving into the app's development and deployment specifics, it's important to first understand how the app works and functions.
 #### Home Page 
 
-
+`![Home Page](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/dashboard_1.png)`
 ### Installation
 
 1. Clone the repository: `git clone https://github.com/NourAshraf01/ffb-procure-web.git`
