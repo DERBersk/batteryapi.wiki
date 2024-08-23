@@ -33,6 +33,6 @@ where (D) is the annual demand in units, (S) is the ordering cost per order, and
 
 With additional time, adequate budget, and abundant relevant data, we aim to realize these features in the future.
 
-References:
+**References:**
 
-Harris, F. W. (1913). How many parts to make at once. Factory: The Magazine of Management, 10(2), 135-136, 152.
+* Harris, F. W. (1913). How many parts to make at once. Factory: The Magazine of Management, 10(2), 135-136, 152.
