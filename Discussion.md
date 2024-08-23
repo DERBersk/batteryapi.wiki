@@ -25,11 +25,9 @@ Throughout the development process of the tool, our greatest challenge was the l
 
 * **Optimal Order Amount:** This feature will help recommend the optimal order quantity. The economic order quantity (EOQ) is used to determine the optimal order quantity. EOQ is calculated using the formula below:
 
-<div align="center">
-
-![EOQ Formula](https://latex.codecogs.com/svg.image?EOQ=\sqrt{\frac{2DS}{H}})
-
-</div>
+$$
+EOQ=\sqrt{\frac{2DS}{H}}
+$$
 
 where (D) is the annual demand in units, (S) is the ordering cost per order, and (H) is the annual holding cost per unit. If the Economic Order Quantity (EOQ) is smaller than the minimum order quantity, it is recommended to place the minimum order.
 
