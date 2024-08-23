@@ -130,7 +130,17 @@ A select few nations have an excess of the resources that are essential to the m
 
 The future market environment is also becoming increasingly volatile due to the geopolitical tensions between China and Taiwan. Battery manufacturers need to closely monitor the evolving trade relations between the USA and China. The abrupt escalation of geopolitical tension or trade disputes has the potential to disrupt established supply chains through trade limitations. For instance, the trade restrictions imposed on Russia following the Russia-Ukraine conflict are expected to impact the supply chain of nickel, which is essential for lithium-ion and electric vehicle batteries. Russia currently holds a 10% share of the global nickel market (https://kpmg.com/us/en/articles/2022/impacts-russia-ukraine-war-supply- chains.html). 
 
-The supply chain for critical minerals, particularly those concentrated in a small number of nations, is susceptible to disruptions triggered by political shifts and changes in mining regulations. When key minerals are heavily concentrated in a few nations, such as lithium for LI-ION batteries, the risk to the supply chain is heightened. One method of determining the concentration of lithium in the global supply chain is through the use of the HHI (Herfindahl-Hirschman Index) (Habib et al., 2016). Political instability measured by world governance indicators, can cause supply disruptions in nations with abundant battery resources, by adversely affecting the nation's capability to sustain its mining output (Kaufmann et al., 2010). 
+The supply chain for critical minerals, particularly those concentrated in a small number of nations, is susceptible to disruptions triggered by political shifts and changes in mining regulations. When key minerals are heavily concentrated in a few nations, such as lithium for LI-ION batteries, the risk to the supply chain is heightened. One method of determining the concentration of lithium in the global supply chain is through the use of the HHI (Herfindahl-Hirschman Index) (Habib et al., 2016).
+
+<div align="center">
+
+![HHI Formula](https://latex.codecogs.com/svg.image?&space;HHI=\sum_{i=1}^{n}s_i^2&space;)
+
+</div>
+
+Where, Si is the squared number of shares of nation i in the market; N represents the number of nations. It is computed as the sum of square of production shares of each producing country.
+
+Political instability measured by world governance indicators, can cause supply disruptions in nations with abundant battery resources, by adversely affecting the nation's capability to sustain its mining output (Kaufmann et al., 2010). 
 
 GPR is associated with wars, terrorism, and any tensions among states and political actors, the threat realization, and the escalation of adverse events that affect the peaceful course of international relations. We Measure adverse geopolitical events and associated risks based on a tally of newspaper articles covering geopolitical tensions based on regularly updated keywords (e.g. trade war, economic sanctions, economic restrictions, terrorism, etc) (Caldara et. al., 2022). Below is the formula to calculate Geopolitical risk based on this approach.
 
