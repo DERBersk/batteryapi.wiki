@@ -121,22 +121,20 @@ $$
 In this case, the deviation from target is $-0.05$, meaning the supplier's on-time delivery rate is $5%$ below the defined target of $95%$. This negative result suggests that the supplier is underperforming in terms of delivering on time. 
 
 **References:**
+* Biedermann, Lukas; Kotzab, Herbert (2021): Supply Chain Risk Management und Supply Chain Resilienz. In WIST 50 (4), pp. 4–12. DOI: 10.15358/0340-1650-2021-4-4. 
 
+* Christopher, Martin; Peck, Helen (2004): Building the Resilient Supply Chain. In The International Journal of Logistics Management 15 (2), pp. 1–14. DOI: 10.1108/09574090410700275. 
 * Pečený, Lumír; Meško, Pavol; Kampf, Rudolf; Gašparík, Jozef (2020): Optimisation in Transport and Logistic Processes. In Transportation Research Procedia 44, pp. 15–22. DOI: 10.1016/j.trpro.2020.02.003. 
+
+* Dickel, Kilian; Juraschek, Max; Herrmann, Christoph (2023): Transition to a resilient and sustainable energy supply system: Decision support for manufacturing companies. In Procedia CIRP 120, pp. 589–594. DOI: 10.1016/j.procir.2023.09.043. 
+
+* Elleuch, H.; Dafaoui, E.; Elmhamedi, A.; Chabchoub, H. (2016): Resilience and Vulnerability in Supply Chain: Literature review. In IFAC-PapersOnLine 49 (12), pp. 1448–1453. DOI: 10.1016/j.ifacol.2016.07.775. 
 
 * García-Alcaraz, Jorge Luis; Díaz-Reza, José Roberto; Flor Montalvo, Francisco Javier; Jiménez-Macías, Emilio; Blanco-Fernández, Julio; Javierre Lardies, Carlos Francisco (2021): Effects of information sharing, decision synchronization and goal congruence on SC performance. In Computers & Industrial Engineering 162, p. 107744. DOI: 10.1016/j.cie.2021.107744. 
 
 * Mensah, Peter; Merkuryev, Yuri (2014): Developing a Resilient Supply Chain. In Procedia - Social and Behavioral Sciences 110, pp. 309–319. DOI: 10.1016/j.sbspro.2013.12.875. 
 
 * Rahman, Towfique; Paul, Sanjoy Kumar; Shukla, Nagesh; Agarwal, Renu; Taghikhah, Firouzeh (2022): Supply chain resilience initiatives and strategies: A systematic review. In Computers & Industrial Engineering 170, p. 108317. DOI: 10.1016/j.cie.2022.108317. 
-
-* Biedermann, Lukas; Kotzab, Herbert (2021): Supply Chain Risk Management und Supply Chain Resilienz. In WIST 50 (4), pp. 4–12. DOI: 10.15358/0340-1650-2021-4-4. 
-
-* Elleuch, H.; Dafaoui, E.; Elmhamedi, A.; Chabchoub, H. (2016): Resilience and Vulnerability in Supply Chain: Literature review. In IFAC-PapersOnLine 49 (12), pp. 1448–1453. DOI: 10.1016/j.ifacol.2016.07.775. 
-
-* Dickel, Kilian; Juraschek, Max; Herrmann, Christoph (2023): Transition to a resilient and sustainable energy supply system: Decision support for manufacturing companies. In Procedia CIRP 120, pp. 589–594. DOI: 10.1016/j.procir.2023.09.043. 
-
-* Christopher, Martin; Peck, Helen (2004): Building the Resilient Supply Chain. In The International Journal of Logistics Management 15 (2), pp. 1–14. DOI: 10.1108/09574090410700275. 
 
 # Geopolitical Risk Index
 
