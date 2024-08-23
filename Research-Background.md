@@ -144,7 +144,7 @@ The future market environment is also becoming increasingly volatile due to the 
 
 The supply chain for critical minerals, particularly those concentrated in a small number of nations, is susceptible to disruptions triggered by political shifts and changes in mining regulations. When key minerals are heavily concentrated in a few nations, such as lithium for LI-ION batteries, the risk to the supply chain is heightened. One method of determining the concentration of lithium in the global supply chain is through the use of the HHI (Herfindahl-Hirschman Index) (Habib et al., 2016). Political instability measured by world governance indicators, can cause supply disruptions in nations with abundant battery resources, by adversely affecting the nation's capability to sustain its mining output (Kaufmann et al., 2010). 
 
-GPR is associated with wars, terrorism, and any tensions among states and political actors, the threat realization, and the escalation of adverse events that affect the peaceful course of international relations. We Measure adverse geopolitical events and associated risks based on a tally of newspaper articles covering geopolitical tensions based on regularly updated keywords (e.g. trade war, economic sanctions, economic restrictions, terrorism, etc). We count the number of articles containing these keywords over a given period (typically monthly). The frequency of articles is used to gauge the level of geopolitical risk at different times. The Caldara and Iacoviello GPR index is determined through an automated text search of the digital archives of 10 prominent newspapers: Chicago Tribune, the Daily Telegraph, Financial Times, The Globe and Mail, The Guardian, the Los Angeles Times, The New York Times, USA Today, The Wall Street Journal, and The Washington Post. To calculate the index, Caldara and Iacoviello tally the number of articles pertaining to adverse geopolitical events in each newspaper for each month, as a proportion of the total number of news articles (Caldara et. al., 2022). Below is the formula to calculate Geopolitical risk based on this approach.
+GPR is associated with wars, terrorism, and any tensions among states and political actors, the threat realization, and the escalation of adverse events that affect the peaceful course of international relations. We Measure adverse geopolitical events and associated risks based on a tally of newspaper articles covering geopolitical tensions based on regularly updated keywords (e.g. trade war, economic sanctions, economic restrictions, terrorism, etc). We count the number of articles containing these keywords over a given period (typically monthly). The frequency of articles is used to gauge the level of geopolitical risk at different times. The Caldara and Iacoviello GPR index is determined through an automated text search of the digital archives of 10 prominent newspapers: Chicago Tribune, the Daily Telegraph, Financial Times, The Globe and Mail, The Guardian, the Los Angeles Times, The New York Times, USA Today, The Wall Street Journal, and The Washington Post. To calculate the index, Caldara and Iacoviello tally the number of articles pertaining to adverse geopolitical events in each newspaper for each month, as a proportion of the total number of news articles (Caldara et. al., 2022). Below is the formula to calculate Geopolitical risk based on this approach:
 
 $$
 GPR \propto \frac{G}{\mu}
@@ -152,9 +152,12 @@ $$
 
 Where, $G$ is articles mentioning adverse Geopoliticial events and $\mu$ is total number of articles.
 
+The data regarding GPR has been updated and is available for download at the beginning of each month. The monthly data include the country-specific GPR indexes (https://www.matteoiacoviello.com/gpr.htm).
 **References:**
 
 * Caldara, D., & Iacoviello, M. (2022). Measuring Geopolitical Risk. American Economic Review, 112(4), 1194-1225.
+
+* Caldara, D., & Iacoviello, M. (n.d.). Geopolitical risk. Retrieved August 23, 2024, from https://www.matteoiacoviello.com/gpr.htm
 
 * Cai, F. (2021). Economics of pandemic: Weathering the storm and restoring growth. Routledge.
 
