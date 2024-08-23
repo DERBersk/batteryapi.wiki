@@ -3,7 +3,7 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
 | **Task**                                                                  | **People Involved**                                                      |
 |---------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | Project Management / Communication with FFB                               | - Deran<br>- Niklas                                                      |
-| Frontend Design / Implementation                                          | - Niklas<br>- Nour<br>- Maja (supported in the end) <br> - Deran (initial setup & dashboard concept)                      |
+| Frontend Design / Implementation                                          | - Niklas<br>- Nour<br>- Maja (supported in the end) <br> - Deran (dashboard concept)                      |
 | Developed Map View                                                        | - Nour                                                                   |
 | Backend Development (Design, Implementation, Initialization, Documentation) | - Dominik<br>- Nour (DevOps)<br>- Atul (initial support)                 |
 | Optimal Order Planning                                                    | - Dominik                                                                |
