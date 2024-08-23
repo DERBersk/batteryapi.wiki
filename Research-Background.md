@@ -146,11 +146,9 @@ The future market environment is also becoming increasingly volatile due to the 
 
 The supply chain for critical minerals, particularly those concentrated in a small number of nations, is susceptible to disruptions triggered by political shifts and changes in mining regulations. When key minerals are heavily concentrated in a few nations, such as lithium for LI-ION batteries, the risk to the supply chain is heightened. One method of determining the concentration of lithium in the global supply chain is through the use of the HHI (Herfindahl-Hirschman Index) (Habib et al., 2016).
 
-<div align="center">
-
-![HHI Formula](https://latex.codecogs.com/svg.image?&space;HHI=\sum_{i=1}^{n}s_i^2&space;)
-
-</div>
+$$
+HHI=\sum_{i=1}^{n}s_i^2
+$$
 
 Where, si is the squared number of shares of nation i in the market; n represents the number of nations. It is computed as the sum of square of production shares of each producing country.
 
