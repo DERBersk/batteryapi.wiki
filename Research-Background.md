@@ -138,7 +138,7 @@ The supply chain for critical minerals, particularly those concentrated in a sma
 
 </div>
 
-Where, Si is the squared number of shares of nation i in the market; N represents the number of nations. It is computed as the sum of square of production shares of each producing country.
+Where, Si is the squared number of shares of nation i in the market; n represents the number of nations. It is computed as the sum of square of production shares of each producing country.
 
 Political instability measured by world governance indicators, can cause supply disruptions in nations with abundant battery resources, by adversely affecting the nation's capability to sustain its mining output (Kaufmann et al., 2010). 
 
