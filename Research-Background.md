@@ -153,6 +153,7 @@ $$
 Where, $G$ is articles mentioning adverse Geopoliticial events and $\mu$ is total number of articles.
 
 The data regarding GPR has been updated and is available for download at the beginning of each month. The monthly data include the country-specific GPR indexes (https://www.matteoiacoviello.com/gpr.htm).
+
 **References:**
 
 * Caldara, D., & Iacoviello, M. (2022). Measuring Geopolitical Risk. American Economic Review, 112(4), 1194-1225.
