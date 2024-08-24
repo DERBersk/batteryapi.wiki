@@ -50,7 +50,7 @@ The first page that loads after logging in is the dashboard page which is also t
 ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/dashboard_1.png)
 
 ### Supplier Management
-![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_2.png)
+[ ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_2.png) ](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_2.png)
 ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_3.png)
 ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_4.png)
 ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/supplier_5.png)
