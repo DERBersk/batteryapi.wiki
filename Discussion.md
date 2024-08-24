@@ -23,7 +23,11 @@ Throughout the development process of the tool, our greatest challenge was the l
 
 * **Project Calendar:** This feature will enhance project visibility and facilitate a thorough understanding and analysis of project-related data and production plans, ultimately leading to better production management. The feature provides an easy interface for accessing projects through a calendar and editing produced products.
 
-* **Optimal Order Amount:** This feature will help recommend the optimal order quantity. The economic order quantity (EOQ) is used to determine the optimal order quantity (Harris, 1913). EOQ is calculated using the formula: $EOQ=\sqrt{\frac{2DS}{H}}$, where ($D$) is the annual demand in units, ($S$) is the ordering cost per order, and ($H$) is the annual holding cost per unit. If the Economic Order Quantity (EOQ) is smaller than the minimum order quantity, it is recommended to place the minimum order.
+* **Optimal Order Amount:** This feature will help recommend the optimal order quantity. The economic order quantity (EOQ) is used to determine the optimal order quantity (Harris, 1913). EOQ is calculated using the formula: 
+
+$EOQ=\sqrt{\frac{2DS}{H}}$ 
+
+where, ($D$) is the annual demand in units, ($S$) is the ordering cost per order, and ($H$) is the annual holding cost per unit. If the Economic Order Quantity (EOQ) is smaller than the minimum order quantity, it is recommended to place the minimum order.
 
 With additional time, adequate budget, and abundant relevant data, we would have realized these features. But having those constraints, we focused on achieving a stable version with all base functionalities, rather than more included features.
 
