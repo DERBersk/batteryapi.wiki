@@ -130,7 +130,7 @@ In this case, the deviation from target is $-0.05$, meaning the supplier's on-ti
 
 * Rahman, Towfique; Paul, Sanjoy Kumar; Shukla, Nagesh; Agarwal, Renu; Taghikhah, Firouzeh (2022): Supply chain resilience initiatives and strategies: A systematic review. In Computers & Industrial Engineering 170, p. 108317. DOI: 10.1016/j.cie.2022.108317. 
 
-SAP Help Portal. (2024). Retrieved August 24, 2024, from https://help.sap.com/docs/BI_CONTENT_747/45e4eda3753c458ead20c81f77c55921/9daa865342bc3d58e10000000a174cb4.html?locale=en-US&version=7.47.20
+* SAP Help Portal. (2024). Retrieved August 24, 2024, from https://help.sap.com/docs/BI_CONTENT_747/45e4eda3753c458ead20c81f77c55921/9daa865342bc3d58e10000000a174cb4.html?locale=en-US&version=7.47.20
 
 # Geopolitical Risk Index
 
