@@ -79,18 +79,12 @@ This index value $(1.17)$ represents the overall environmental impact of this ba
 **References:**
 
 * Bare, J. (2014). Development of impact assessment methodologies for environmental sustainability. Clean Technologies and Environmental Policy, 16(5), 681-690. doi:10.1007/s10098-013-0685-4.
-
-* Islam, S., Ponnambalam, S. G., & Lam, H. L. (2016). A novel framework for analyzing the green value of food supply chain based on life cycle assessment. Clean Technologies and Environmental Policy, 18(5), 1351–1364. doi:10.1007/s10098-016-1153-7
-
-* Llamas-Orozco, J. A., Meng, F., Walker, G. S., Abdul-Manan, A. F. N., MacLean, H. L., Posen, I. D., McKechnie, J., & Amon, C. H. (2023). Estimating the environmental impacts of global lithium-ion battery supply chain: A temporal, geographical, and technological perspective. PNAS Nexus, 2(1), 1357-1373. doi:10.1093/pnasnexus/pgad361.
-
-* Sikdar, S. K. (2009). On aggregating multiple indicators into a single metric for sustainability. Clean Technologies and Environmental Policy, 11(2), 157-161. doi:10.1007/s10098-008-0175-2
-
-* Sikdar, S. K., Sengupta, D., & Harten, P. (2012). More on aggregating multiple indicators into a single index for sustainability analyses. Clean Technologies and Environmental Policy, 14(5), 765-773. doi:10.1007/s10098-011-0456-3
-
 * Brandi, H. S., Daroda, R. J., & Olinto, A. C. (2014). The use of the Canberra metrics to aggregate metrics to sustainability. Clean Technologies and Environmental Policy, 16(5), 911-920. doi:10.1007/s10098-013-0693-4
-
+* Islam, S., Ponnambalam, S. G., & Lam, H. L. (2016). A novel framework for analyzing the green value of food supply chain based on life cycle assessment. Clean Technologies and Environmental Policy, 18(5), 1351–1364. doi:10.1007/s10098-016-1153-7
+* Llamas-Orozco, J. A., Meng, F., Walker, G. S., Abdul-Manan, A. F. N., MacLean, H. L., Posen, I. D., McKechnie, J., & Amon, C. H. (2023). Estimating the environmental impacts of global lithium-ion battery supply chain: A temporal, geographical, and technological perspective. PNAS Nexus, 2(1), 1357-1373. doi:10.1093/pnasnexus/pgad361.
 * Olinto, A. C. (2014). Vector space theory of sustainability assessment of industrial processes. Clean Technologies and Environmental Policy, 16(8), 1815-1820. doi:10.1007/s10098-014-0728-0
+* Sikdar, S. K. (2009). On aggregating multiple indicators into a single metric for sustainability. Clean Technologies and Environmental Policy, 11(2), 157-161. doi:10.1007/s10098-008-0175-2
+* Sikdar, S. K., Sengupta, D., & Harten, P. (2012). More on aggregating multiple indicators into a single index for sustainability analyses. Clean Technologies and Environmental Policy, 14(5), 765-773. doi:10.1007/s10098-011-0456-3
 
 # Reliability Index
 
