@@ -1,9 +1,9 @@
 # Sustainability Index
 The environmental impact is a critical concern in evaluating the sustainability of supply chains. A comprehensive assessment of the environmental impact across the life cycle of a supply chain, from manufacturing to distribution, is essential for understanding its sustainability. Typically, individual environmental impact categories are aggregated to determine which supply chain performs better in terms of specific environmental criteria. However, this approach faces significant challenges:
 
-1. Simultaneous Trends: Different environmental impact categories can exhibit both increasing and decreasing trends simultaneously for the same product, making comparisons complex (Islam, Ponnambalam, & Lam, 2016).
+1**. Simultaneous Trends:** Different environmental impact categories can exhibit both increasing and decreasing trends simultaneously for the same product, making comparisons complex (Islam, Ponnambalam, & Lam, 2016).
 
-1. Measurement Units: Each impact category is measured in different units, complicating the aggregation of these impacts into a single comparable metric (Bare, 2014).
+1. **Measurement Units:** Each impact category is measured in different units, complicating the aggregation of these impacts into a single comparable metric (Bare, 2014).
 
 According to Sikdar (2009), this kind of problem can be stated as comparing various multi-dimensional choices, and using a numerical value can help in decision-making (Sikdar, 2009). Therefore, a quantifiable indicator is necessary. This indicator should encapsulate all impact categories for a single product into a single index, simplifying comparison across different supply chains during decision-making.
 For instance, sourcing raw materials from a remote mining site might result in higher transportation emissions. However, if this site uses more sustainable practices, such as utilizing renewable energy for mining operations, the overall environmental impact could be lower compared to a closer site with less sustainable practices (Llamas-Orozco et al., 2023).
