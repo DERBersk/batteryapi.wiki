@@ -1,7 +1,7 @@
 # Sustainability Index
 The environmental impact is a critical concern in evaluating the sustainability of supply chains. A comprehensive assessment of the environmental impact across the life cycle of a supply chain, from manufacturing to distribution, is essential for understanding its sustainability. Typically, individual environmental impact categories are aggregated to determine which supply chain performs better in terms of specific environmental criteria. However, this approach faces significant challenges:
 
-1**. Simultaneous Trends:** Different environmental impact categories can exhibit both increasing and decreasing trends simultaneously for the same product, making comparisons complex (Islam, Ponnambalam, & Lam, 2016).
+1. **Simultaneous Trends:** Different environmental impact categories can exhibit both increasing and decreasing trends simultaneously for the same product, making comparisons complex (Islam, Ponnambalam, & Lam, 2016).
 
 1. **Measurement Units:** Each impact category is measured in different units, complicating the aggregation of these impacts into a single comparable metric (Bare, 2014).
 
