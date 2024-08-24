@@ -102,7 +102,7 @@ Hovering over a country will show it's risk index.
 ### Production Management
 In production management, you could also create and edit projects, products and materials, assign products to projects and assign materials to products. 
 
-`![Production Dashboard (WIP)](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_19.png)`
+[ ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_19.png) ](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_19.png)
 
 [ ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_20.png) ](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/production_20.png)
 
