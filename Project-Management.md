@@ -8,7 +8,7 @@ Our team organized in a SCRUM-like fashion, with team calls occurring every Mond
 | Backend Development (Design, Implementation, Initialization, Documentation) | - Dominik<br>- Nour (DevOps)<br>- Atul (initial support)                 |
 | Optimal Order Planning                                                    | - Dominik                                                                |
 | Mock Data Generation                                                      | - Atul<br>- Maja<br>- Zeynep<br> - Dominik                                             |
-| Index Development (Supplier Reliability, Geopolitical Risk, Sustainability) | - Atul (Geopolitical Risk)<br>- Deran (Reliability & Geopolitical Risk)<br>- Zeynep (Sustainability)<br>- Dominik (Integration) |
+| Index Development (Supplier Reliability, Geopolitical Risk, Sustainability) | - Atul (Geopolitical Risk)<br>- Deran (Reliability & Geopolitical Risk)<br>- Zeynep with help of Maja (Sustainability)<br>- Dominik (Integration) |
 | Participated in Expert Interviews                                         | - Dominik<br>- Niklas<br>- Nour<br>- Maja<br>- Zeynep<br>- Deran |
 | Presented in Intermediary                                                 | - Atul<br>- Deran<br>- Maja<br>- Zeynep<br>- Nour                        |
 | Presented in Final Presentation                                           | - Deran (Indices)<br>- Dominik (Implementation)<br>- Niklas (Introduction / Motivation)<br>- Nour (Frontend) |
