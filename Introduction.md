@@ -36,12 +36,11 @@ Recent studies have also highlighted the importance of integrating real-time dat
 4. Support Sustainable Practices: Design the system to align with Fraunhofer’s commitment to sustainability, ensuring that procurement processes contribute positively to environmental objectives.
 
 **References:**
-* Vieira, A. A. C., Dias, L., Santos, M. Y., Pereira, G., & Oliveira, J. A. (2020). Supply chain data integration: A literature review. Journal of Industrial Information Integration, 19, 100161. DOI:10.1016/j.jii.2020.100161
-
-* Pattanayak, S., Roy, S., & Satpathy, B. (2019). Does Integration of Business Processes and ERP Improves Supply Chain Performances? Evidence from Indian Capital Goods Industry. Vision: The Journal of Business Perspective, 23(3), 341-356. DOI:10.1177/0972262919862902
 
 * Munir, M., Jajja, M. S. S., Chatha, K. A., & Farooq, S. (2020). Supply chain risk management and operational performance: The enabling role of supply chain integration. International Journal of Production Economics, 227, 107667. DOI:10.1016/j.ijpe.2020.107667
- 
+* Pattanayak, S., Roy, S., & Satpathy, B. (2019). Does Integration of Business Processes and ERP Improves Supply Chain Performances? Evidence from Indian Capital Goods Industry. Vision: The Journal of Business Perspective, 23(3), 341-356. DOI:10.1177/0972262919862902
+* Vieira, A. A. C., Dias, L., Santos, M. Y., Pereira, G., & Oliveira, J. A. (2020). Supply chain data integration: A literature review. Journal of Industrial Information Integration, 19, 100161. DOI:10.1016/j.jii.2020.100161
+
 # Goal Formulation
 
 After analyzing the problem statement and thoroughly understanding the operational needs of the organization, we decided to develop an intelligent tool for supplier selection and order optimization. Our tool consist of the following modules:
