@@ -46,7 +46,8 @@ Before diving into the app's development and deployment specifics, it's importan
 
 #### Home Page
 
-The first page that loads after logging in is the dashboard page which is also the main home page. 
+The first page that loads after logging in is the dashboard page which is also the main home page.
+ 
 [ ![](https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/dashboard_1.png) ]
 (https://github.com/DERBersk/batteryapi/blob/main/wiki_images/walk_throughs/dashboard_1.png)
 
