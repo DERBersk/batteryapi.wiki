@@ -29,13 +29,13 @@ The Sustainability Indicator Function calculates the Green Value by aggregating 
 
 ### **Steps in the Function:**
 
-1. Data Collection: Gather data on various environmental impact categories across the supply chain's life cycle stages (manufacturing, distribution, etc.).
+1. **Data Collection:** Gather data on various environmental impact categories across the supply chain's life cycle stages (manufacturing, distribution, etc.).
 
-2. Normalization: Normalize the data to account for different units of measurement, converting them into a common scale.
+2. **Normalization:** Normalize the data to account for different units of measurement, converting them into a common scale.
 
-3. Vector Space Aggregation: Apply vector space theories to combine the normalized data into a single vector representation.
+3. **Vector Space Aggregation:** Apply vector space theories to combine the normalized data into a single vector representation.
 
-4. Index Calculation: Compute the Green Value index from the aggregated vector, providing a quantifiable measure of the supply chain's overall environmental impact.
+4. **Index Calculation:** Compute the Green Value index from the aggregated vector, providing a quantifiable measure of the supply chain's overall environmental impact.
 
 ### **Example Calculation**
 
