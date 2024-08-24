@@ -128,7 +128,7 @@ The Options endpoint allows for management of the general Options. Order Data ca
     * the database (when developing, a path to a data.db file suffices)
 5. Run `python api/app.py` in the terminal (also possible in VSCode or other editors)
 
-When completing the steps, the BatteryAPI is running. An other way to launch the application is to use Docker, which is described in the following.
+When completing the steps, the BatteryAPI is running. Another way to launch the application is to use Docker, which is described in the following.
 
 ### Installation with Docker
 
