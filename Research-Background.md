@@ -173,11 +173,11 @@ The data regarding GPR has been updated and is available for download at the beg
 
 # Optimal Order Planning
 
-Effective order planning is essential for maintaining a well-functioning supply chain, particularly in industries with high demand variability and complex supplier networks. The optimal order planning process is designed to streamline procurement operations by calculating the most efficient order quantities while considering multiple strategic factors such as price, lead time, sustainability, and risk.
+Effective order planning is essential for maintaining a well-functioning supply chain, particularly in industries with high demand variability and complex supplier networks (Choi et al., 2022). The optimal order planning process is designed to streamline procurement operations by calculating the most efficient order quantities while considering multiple strategic factors such as price, lead time, sustainability, and risk.
 
 **Algorithm Foundation**
 
-The optimal order planning process implemented in this project is grounded in a heuristic approach, specifically the Network Heuristic method, which has been adapted to the unique requirements of battery production. The algorithm operates on a weekly basis, adjusting to the dynamic nature of supply and demand over a rolling five-week period. This method ensures that the procurement process remains responsive to changing conditions and can adapt to fluctuations in material availability and production schedules.
+The optimal order planning process implemented in this project is grounded in a heuristic approach, specifically the Network Heuristic method, which has been adapted to the unique requirements of battery production. Heuristic methods like this are often employed in complex supply chain scenarios due to their ability to provide robust solutions under uncertainty (Yavari & Geraeli, 2019). The algorithm operates on a weekly basis, adjusting to the dynamic nature of supply and demand over a rolling five-week period. This method ensures that the procurement process remains responsive to changing conditions and can adapt to fluctuations in material availability and production schedules.
 
 **Key Steps in the Algorithm**
 
